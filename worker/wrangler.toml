@@ -1,0 +1,9 @@
+name = "ceiasta-proxy"
+main = "src/index.js"
+compatibility_date = "2026-06-21"
+
+[vars]
+# gemini-2.5-flash = rapid (~2s) și stabil; 2.0-flash ca rezervă.
+GEMINI_MODEL = "gemini-2.5-flash"
+GEMINI_FALLBACK_MODEL = "gemini-2.0-flash"
+ALLOWED_ORIGIN = "https://munteancd.github.io"

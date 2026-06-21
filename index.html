@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ce-i asta? — identificator natură</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#2e7d32">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>🔍 Ce-i asta?</h1></header>
+  <main>
+    <input type="file" id="file-input" accept="image/*" capture="environment" hidden>
+    <button id="capture-btn">📷 Fă o poză</button>
+    <p class="hint">Insecte, plante, ciuperci, pietre, animale — pune poza, îți spun ce e. Orientativ.</p>
+    <div id="status"></div>
+    <div id="result"></div>
+    <section id="journal"><h2>Jurnal</h2><div id="journal-list"></div></section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
